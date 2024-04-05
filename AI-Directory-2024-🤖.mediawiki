@@ -3,31 +3,46 @@
 <h3>2024 Top Open Source AI Projects</h3>
 
 <b>These open source projects are valuable additions to the growing landscape of tools and applications leveraging Large Language Models (LLMs). Join me and Explore their potential impact on AI development and programming practices, you will enjoy embracing the possibilities these event horizon technologies offer</b>
-
+<p>
 <ul>
-<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively.</li>
-    <li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks.</li>
-    <li><b><a href="https://github.com/stitionai/devika">Devika</a></b> - Devika is an Agentic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.</li>
-    <li><b><a href="https://github.com/developersdigest/llm-answer-engine">Local Perplexity AI</a></b> - Perplexity-Inspired Answer Engine using Next.js, Groq, Mixtral, Langchain, OpenAI, Brave & Serper</li>
-    <li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.</li>
-    <li><b><a href="https://github.com/danielmiessler/fabric/activity">Fabric</a></b> - Fabric is an open-source framework for augmenting humans using AI. It provides a modular framework for solving specific problems using a crowdsourced set of AI prompts.</li>
-    <li><b><a href="https://github.com/deepseek-ai/DeepSeek-Coder">DeepSeek Coder</a></b> - DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.</li>
-    <li><b><a href="https://github.com/microsoft/autogen">AutoGen Studio</a></b> - AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, conversable, and allow human participation.</li>
-    <li><b><a href="https://github.com/haotian-liu/LLaVA">LLaVA</a></b> - LLaVA is a Large Language and Vision Assistant with Visual Instruction Tuning, built towards GPT-4V level capabilities.</li>
-    <li><b><a href="https://github.com/paul-gauthier">Aider</a></b> - Aider is a command-line tool that edits code stored in your local Git repository. Aider directly edits the code and commits the changes with sensible messages.</li>
-    <li><b><a href="https://github.com/Pythagora-io/pythagora">GTP Pilot</a></b> -  GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues.</li>
-    <li><b><a href="https://github.com/BuilderIO/ai-shell">Shell-AI</a></b> - Shell-AI is a CLI utility that brings the power of natural language understanding to your command line. Simply input what you want to do, and shai will suggest commands to achieve your intent.</li>
-    <li><b><a href="https://botpress.com/">BotPress</a></b> - BotPress is the standard developer stack to build, run, and improve conversational AI applications.</li>
-    <li><b><a href="https://github.com/gpt-engineer-org/gpt-engineer">GTP-Engineer</a></b> -  GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it.</li>
-    <li><b><a href="https://github.com/databricks/databricks-sdk-py">Databricks</a></b> - DBRX is a mixture-of-experts (MoE) large language model trained from scratch by databricks.</li>
-<li><b><a href="https://lmstudio.ai/">LM Studio</a></b> - LM Studio is not open-source but provides a free UI for running any open-source LLM locally, similar to Ollama.
-  </ul>  
+<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively ⭐⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks⭐⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/stitionai/devika">Devika</a></b> - Devika is an Agentic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/Pythagora-io/pythagora">GTP Pilot</a></b> -  GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/deepseek-ai/DeepSeek-Coder">DeepSeek Coder</a></b> - DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.⭐⭐</li><br/>
     
+<li><b><a href="https://github.com/databricks/databricks-sdk-py">Databricks</a></b> - DBRX is a mixture-of-experts (MoE) large language model trained from scratch by databricks⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/microsoft/autogen">AutoGen Studio</a></b> - AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, conversable, and allow human participation⭐</li><br/>
+
+<li><b><a href="https://github.com/gpt-engineer-org/gpt-engineer">GTP-Engineer</a></b> - GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it⭐</li><br/>
+    
+<li><b><a href="https://github.com/danielmiessler/fabric/activity">Fabric</a></b> - Fabric is an open-source framework for augmenting humans using AI. It provides a modular framework for solving specific problems using a crowdsourced set of AI prompts.</li><br/>
+   
+<li><b><a href="https://github.com/haotian-liu/LLaVA">LLaVA</a></b> - LLaVA is a Large Language and Vision Assistant with Visual Instruction Tuning, built towards GPT-4V level capabilities.</li><br/>
+    
+<li><b><a href="https://github.com/paul-gauthier">Aider</a></b> - Aider is a command-line tool that edits code stored in your local Git repository. Aider directly edits the code and commits the changes with sensible messages.</li><br/>
+       
+<li><b><a href="https://github.com/BuilderIO/ai-shell">Shell-AI</a></b> - Shell-AI is a CLI utility that brings the power of natural language understanding to your command line. Simply input what you want to do, and shai will suggest commands to achieve your intent.</li><br/>
+    
+<li><b><a href="https://botpress.com/">BotPress</a></b> - BotPress is the standard developer stack to build, run, and improve conversational AI applications.</li><br/>
+    
+<li><b><a href="https://github.com/developersdigest/llm-answer-engine">Local Perplexity AI</a></b> - Perplexity-Inspired Answer Engine using Next.js, Groq, Mixtral, Langchain, OpenAI, Brave & Serper</li><br/>
+
+<li><b><a href="https://lmstudio.ai/">LM Studio</a></b> - LM Studio is not open-source but provides a free UI for running any open-source LLM locally, similar to Ollama.</li><br/>
+  </ul>  
+</p>    
 
 
-<h3>2024 Top Close source AI Projects</h3>
+<h3>2024 Recommended AI Tools</h3>
 <ul>
-  <li><a href="https://platform.openai.com/playground">OpenAI Playground</a> - GPT-3 / GPT 3.5 / GPT-4 including 4 interaction modes ⭐</li>
+  <li><a href="https://platform.openai.com/playground">OpenAI Playground</a> - GPT-4-0125-preview AI vision, agents with tools and file upload ⭐⭐⭐</li>
   <li><a href="https://gradio.app/">GradIO App</a> - Build and share ML prototypes easily! Create web apps with minimal lines of Python code.</li>
   <li><a href="https://www.grammarly.com/grammar-checker/">Grammarly Grammar Checker</a> - One of the best grammar checkers available online today, powered by machine learning algorithms.</li>
   <li><a href="https://chatbase.com/">ChatBase</a> - Collect user feedback and monitor conversations across all channels. Improve customer satisfaction and engagement.</li>
